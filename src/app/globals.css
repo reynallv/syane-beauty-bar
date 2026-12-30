@@ -1,0 +1,138 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-alabaster: #fdf0f5;
+  --color-cream: #fff9fb;
+  --color-blush: #f9dfe9;
+  --color-plum: #23141b;
+  --color-plum-soft: #5f4b53;
+  --color-espresso: #1a1015;
+
+  --font-serif: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+:root {
+  --syane-accent: #8c2d46;
+  --syane-accent-soft: rgba(140, 45, 70, 0.14);
+  --syane-wash-end: #f6e5ea;
+  --surface-card: #fffcfa;
+  --surface-elevated: #faf5f2;
+  --surface-pill: rgba(255, 252, 250, 0.88);
+  --fg-main: #23141b;
+  --fg-muted: #5f4b53;
+}
+
+html[data-theme="dark"] {
+  background-color: #140d11;
+  --surface-card: #1f141a;
+  --surface-elevated: #2a1c24;
+  --surface-pill: rgba(31, 20, 26, 0.88);
+  --fg-main: #f8eff2;
+  --fg-muted: #c2aeb6;
+}
+html[data-theme="dark"] body { background-color: #140d11; color: #f8eff2; }
+html[data-theme="dark"] .syane-stage-bg { background: radial-gradient(78% 88% at 38% 36%, #24171e 0%, #150e12 56%, #0f0a0d 100%); }
+html[data-theme="dark"] .bg-cream, html[data-theme="dark"] .bg-cream\/95, html[data-theme="dark"] .bg-cream\/85, html[data-theme="dark"] .bg-cream\/80, html[data-theme="dark"] .bg-cream\/90 { background-color: #1f141a !important; }
+html[data-theme="dark"] .bg-alabaster { background-color: #140d11 !important; }
+html[data-theme="dark"] .text-plum { color: #f8eff2 !important; }
+html[data-theme="dark"] .text-plum-soft { color: #c2aeb6 !important; }
+html[data-theme="dark"] .syane-spec-dd { color: #f8eff2; }
+html[data-theme="dark"] .syane-spec-dt { color: #b69fa8; }
+
+html {
+  box-sizing: border-box;
+  overflow-x: clip;
+  background-color: #faf5f2;
+}
+
+body {
+  margin: 0;
+  color: #23141b;
+  font-family: var(--font-sans);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.syane-stage-bg {
+  background: radial-gradient(
+    78% 88% at 38% 36%,
+    #fffcfa 0%,
+    #faf5f2 54%,
+    #f1e5e0 100%
+  );
+  transition: background 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.syane-accent-bg {
+  background-color: var(--syane-accent);
+  transition: background-color 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.syane-accent-text {
+  color: var(--syane-accent);
+  transition: color 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.syane-hs {
+  position: absolute;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 36px;
+  padding: 0 14px 0 10px;
+  border-radius: 99px;
+  background: rgba(255, 252, 250, 0.95);
+  color: #23141b;
+  font-weight: 600;
+  font-size: 12px;
+  white-space: nowrap;
+  box-shadow: 0 8px 24px rgba(35, 20, 27, 0.2);
+  transform: translate(-50%, -50%);
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.25s, color 0.25s;
+}
+
+.syane-hs:hover,
+.syane-hs[data-active="true"] {
+  background: #23141b;
+  color: #fffcfa;
+  transform: translate(-50%, -50%) scale(1.05);
+}
+
+.syane-eyebrow {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--syane-accent);
+}
+
+.syane-spec-dt {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #77636b;
+}
+
+.syane-spec-dd {
+  margin-top: 6px;
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: clamp(24px, 2.3vw, 36px);
+  line-height: 1;
+  color: #23141b;
+}
+
+h1, h2, h3 { font-family: "Bricolage Grotesque", system-ui, sans-serif; letter-spacing: -0.03em; }
+body { font-family: "DM Sans", system-ui, sans-serif; }
