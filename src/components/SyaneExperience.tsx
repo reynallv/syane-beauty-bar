@@ -214,7 +214,7 @@ export function SyaneExperience() {
     service.options.find((o) => o.id === selectedOptionId) ?? service.options[0];
 
   const whatsappBookingUrl = useMemo(() => {
-    const msg = `Halo Syane Beauty Bar, saya ingin booking layanan ${service.name} — ${selectedOption.label} (${selectedOption.duration}). Pilihan jadwal: ${preferredDay}, ${preferredTime}.`;
+    const msg = `Halo Syane Beauty Bar, saya ingin booking layanan ${service.name}, ${selectedOption.label} (${selectedOption.duration}). Pilihan jadwal: ${preferredDay}, ${preferredTime}.`;
     return `${SYANE_INFO.whatsappHref}?text=${encodeURIComponent(msg)}`;
   }, [service.name, selectedOption, preferredDay, preferredTime]);
 
@@ -783,7 +783,7 @@ export function SyaneExperience() {
           <div className="space-y-4 lg:col-span-7">
             <div className="overflow-hidden rounded-3xl border border-cream/25 bg-espresso">
               <iframe
-                title="Peta Lokasi Syane Beauty Bar — Ruko La Fenza, Cikarang Selatan"
+                title="Peta Lokasi Syane Beauty Bar, Ruko La Fenza, Cikarang Selatan"
                 src="https://maps.google.com/maps?q=Syane+Beauty+Bar+Ruko+La+Fenza+Villa+Mutiara+Cikarang&t=&z=16&ie=UTF8&iwloc=&output=embed"
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
@@ -798,7 +798,7 @@ export function SyaneExperience() {
       <ModernFooter
         brandWordmark={SYANE_INFO.shortName}
         fullName={SYANE_INFO.name}
-        tagline={`${SYANE_INFO.positioning} — Hair Bar, Lash Bar & Nail Bar eksklusif khusus wanita di ${SYANE_INFO.locationShort}.`}
+        tagline={`${SYANE_INFO.positioning}, Hair Bar, Lash Bar & Nail Bar eksklusif khusus wanita di ${SYANE_INFO.locationShort}.`}
         address={SYANE_INFO.address}
         hours={SYANE_INFO.hours}
         ratingBadge={`${SYANE_INFO.rating} ★ · ${SYANE_INFO.reviews} Google Reviews`}

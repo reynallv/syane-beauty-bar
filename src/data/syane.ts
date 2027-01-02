@@ -58,7 +58,7 @@ export const BAR_SERVICES: BarService[] = [
     name: "Hair Bar",
     tagline: "Silky movement. Private comfort.",
     summary:
-      "Perawatan rambut khusus wanita — mulai dari haircut presisi, hair coloring, keratin smoothing, hingga hair spa di ruang privat yang nyaman dan hijab-friendly.",
+      "Perawatan rambut khusus wanita, mulai dari haircut presisi, hair coloring, keratin smoothing, hingga hair spa di ruang privat yang nyaman dan hijab-friendly.",
     accent: "#D9467A",
     accentSoft: "rgba(217, 70, 122, 0.15)",
     washEnd: "#FFE2EC",
@@ -74,7 +74,7 @@ export const BAR_SERVICES: BarService[] = [
     sensoryLine:
       "Ruang perawatan khusus wanita di Ruko La Fenza yang tenang, bersih, dan membuat Anda bebas melepas penat.",
     highlights: [
-      { label: "Ladies-Only Privacy", desc: "Area tertutup khusus wanita — nyaman untuk klien berhijab maupun non-hijab." },
+      { label: "Ladies-Only Privacy", desc: "Area tertutup khusus wanita, nyaman untuk klien berhijab maupun non-hijab." },
       { label: "Personal Stylist Consult", desc: "Konsultasi bentuk wajah dan kondisi batang rambut sebelum tindakan." },
       { label: "Nourishing Formula", desc: "Menggunakan rangkaian perawatan lembut agar rambut tetap berkilau sehat." },
     ],
@@ -114,7 +114,7 @@ export const BAR_SERVICES: BarService[] = [
     name: "Lash Bar",
     tagline: "Soft flutter. Effortless mornings.",
     summary:
-      "Eyelash extension dan lash lift yang disesuaikan dengan bentuk mata Anda — terasa ringan, rapi, dan tahan lama untuk rutinitas harian maupun acara spesial.",
+      "Eyelash extension dan lash lift yang disesuaikan dengan bentuk mata Anda, terasa ringan, rapi, dan tahan lama untuk rutinitas harian maupun acara spesial.",
     accent: "#B84274",
     accentSoft: "rgba(184, 66, 116, 0.15)",
     washEnd: "#FBE0ED",
@@ -184,7 +184,7 @@ export const BAR_SERVICES: BarService[] = [
     ],
     sensoryHeadline: ["Clean Cuticles.", "Sheer Gloss."],
     sensoryLine:
-      "Sentuhan feminin bersih di ujung jari — dikerjakan teliti dengan peralatan steril.",
+      "Sentuhan feminin bersih di ujung jari, dikerjakan teliti dengan peralatan steril.",
     highlights: [
       { label: "Thorough Cuticle Care", desc: "Kutikula dibersihkan halus sehingga gel tampak mulus dan tahan lama." },
       { label: "Curated Gel Shades", desc: "Ratusan pilihan warna nude, sheer blush, hingga shimmer modern." },
@@ -226,7 +226,7 @@ export const BAR_SERVICES: BarService[] = [
     name: "Full Beauty Bar",
     tagline: "One visit. Complete refresh.",
     summary:
-      "Gabungkan perawatan Hair, Lash, dan Nail dalam satu kunjungan santai di ruang khusus wanita Syane Beauty Bar — hemat waktu dengan hasil menyeluruh.",
+      "Gabungkan perawatan Hair, Lash, dan Nail dalam satu kunjungan santai di ruang khusus wanita Syane Beauty Bar, hemat waktu dengan hasil menyeluruh.",
     accent: "#A83B68",
     accentSoft: "rgba(168, 59, 104, 0.15)",
     washEnd: "#F8DFE9",
