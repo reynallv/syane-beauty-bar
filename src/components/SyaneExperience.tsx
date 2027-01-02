@@ -67,6 +67,7 @@ export function SyaneExperience() {
 
   const handleSelectService = (nextId: BarServiceId) => {
     setServiceId(nextId);
+    window.dispatchEvent(new CustomEvent("lenis-scroll-to", { detail: 0 }));
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
@@ -668,7 +669,8 @@ export function SyaneExperience() {
                   type="button"
                   onClick={() => {
                     setServiceId(s.id);
-                    window.scrollTo({ top: 0, behavior: "smooth" });
+                    window.dispatchEvent(new CustomEvent("lenis-scroll-to", { detail: 0 }));
+    window.scrollTo({ top: 0, behavior: "smooth" });
                   }}
                   className={`group flex flex-col overflow-hidden rounded-2xl border text-left transition-all cursor-pointer ${
                     current ? "border-plum bg-alabaster" : "border-plum/12 bg-cream hover:border-plum/45"
